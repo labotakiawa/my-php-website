@@ -1,0 +1,9 @@
+
+# Tự động ưu tiên index.php
+DirectoryIndex index.php index.html
+
+# Bật Rewrite
+RewriteEngine On
+
+# Không hiển thị danh sách file và thư mục
+Options -Indexes
